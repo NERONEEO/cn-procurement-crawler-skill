@@ -1,5 +1,7 @@
 # 中国政府采购公告采集 Skill
 
+[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE) · Copyright (c) 2026 NERONEEO
+
 从[中国政府采购网](https://www.ccgp.gov.cn/cggg/)采集公开公告。可通过 Codex 调用，也可在命令行独立运行。支持标题检索、公告筛选、按原文链接去重、详情提取和 JSON 导出。无需配置模型密钥或数据库。
 
 > **在线采集要求公网出口 IP 位于中国大陆境内。** 请确认运行脚本的机器访问中国政府采购网时使用的实际出口。启用 VPN、代理或云端运行环境后，出口可能与设备所在地不同。`--confirm-mainland-ip` 表示使用者已确认，脚本不会查询第三方定位服务或更改网络设置。离线演示和本地网页解析无需中国大陆 IP。
@@ -80,3 +82,11 @@ python "$SKILL/scripts/crawl.py" --mode html --html ./list.html --keyword 设备
 ## 测试
 
 在仓库根目录运行 `python -m unittest discover -s tests -v`。测试不会向采购网站发起请求。
+
+## 许可
+
+本项目采用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`），属于源码可用许可。由于对特定主体设有限制，它不符合 [OSI 开源定义第 5 条](https://opensource.org/osd)。符合许可条件的用户可以修改、分发和商用，分发时须保留版权及许可声明，并将第 2 条的排除条件延续到衍生作品中。
+
+第 2 条排除 Anthropic、其关联方及条款列明的其他主体，包括为 Anthropic 或其关联方利益运行的 Claude Code。独立用户可以为自身与 Anthropic 无关的目的使用自己选择的工具，包括 Claude Code。这不会授予 Anthropic 留存本项目内容或将其用于训练、评估等用途的权利。
+
+许可范围以[完整条款](LICENSE)为准。单独安装的 Skill 也附带[许可副本](skills/cn-procurement-crawler/LICENSE)。第三方依赖和采集到的公告内容各自适用其原有的许可或使用条件。

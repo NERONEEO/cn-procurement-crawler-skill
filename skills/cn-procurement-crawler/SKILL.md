@@ -1,5 +1,6 @@
 ---
 name: cn-procurement-crawler
+license: LicenseRef-MITNC-1.0
 description: 在中国政府采购网（CCGP）按标题检索或采集公开采购公告，按发布日期、地域、公告类型和关键词筛选，提取采购人、预算、最高限价和投标截止时间并导出 JSON。也可离线解析用户保存的该站列表页或用虚构样例演示。在线采集要求访问目标网站的公网出口 IP 位于中国大陆境内。
 ---
 
