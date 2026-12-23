@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+runs/
+announcement_raw.jsonl
+announcements.json

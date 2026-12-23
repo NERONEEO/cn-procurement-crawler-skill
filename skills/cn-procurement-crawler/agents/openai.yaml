@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国政府采购公告采集"
+  short_description: "采集和筛选中国政府采购公告，在线运行需中国大陆境内出口 IP"
+  default_prompt: "用 $cn-procurement-crawler 离线演示如何筛选网络设备采购公告并导出 JSON。"
